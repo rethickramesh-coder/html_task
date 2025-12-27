@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Music Player</title>
+  <link rel="stylesheet" href="music.css">
+</head>
+<body>
+
+<div class="player">
+  <h2>Now Playing</h2>
+  <p>Song Name</p>
+
+  <div class="controls">
+    <button>⏮</button>
+    <button class="play">▶</button>
+    <button>⏭</button>
+  </div>
+
+  <input type="range">
+</div>
+
+</body>
+</html>
+
+<style>
+body {
+  background: #222;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  font-family: Arial;
+}
+
+.player {
+  background: #fff;
+  padding: 20px;
+  width: 250px;
+  text-align: center;
+  border-radius: 10px;
+}
+
+.controls button {
+  font-size: 20px;
+  margin: 10px;
+  cursor: pointer;
+  border: none;
+  background: none;
+}
+
+.controls button:hover {
+  color: green;
+}
+
+.play {
+  font-size: 30px;
+}
+</style>
